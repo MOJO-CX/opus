@@ -33,7 +33,7 @@
 	"devDependencies": {
 		"@types/node": "^18.11.2",
 		"eslint": "^8.25.0",
-		"eslint-config-neon": "^0.1.39",
+		"eslint-config-neon": "^0.1.25",
 		"eslint-formatter-pretty": "^4.1.0",
 		"node-gyp": "^9.3.0",
 		"prettier": "^2.7.1",
